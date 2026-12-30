@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+Python Course/path/to/venv/
+
+# Environment variables & secrets
+.env
+.env.local
